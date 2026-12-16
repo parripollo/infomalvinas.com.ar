@@ -795,10 +795,10 @@
   },
   "malvinas-argentinas-reporte-regional": {
     "title": "Malvinas Argentinas - Reporte Regional",
-    "link": "https://reporteregional.com/secciones/malvinas/page/57/",
+    "link": "https://reporteregional.com/secciones/malvinas/page/61/",
     "description": "Malvinas Argentinas Reporte Regional",
-    "pub_date": "06/11/2026",
-    "pub_date_raw": "2026-11-06T15:27:26",
+    "pub_date": "14/12/2026",
+    "pub_date_raw": "2026-12-14T14:35:03",
     "image": null,
     "source_name": "Reporte Regional",
     "source_type": "google_news",
@@ -2954,11 +2954,12 @@
     "description": "Malvinas Argentinas: un peatón resultó lesionado tras un accidente en la Ruta 19 Reporte Regional",
     "pub_date": "14/12/2026",
     "pub_date_raw": "2026-12-14T12:30:59",
-    "image": null,
+    "image": "/img/d399c2d542cb9e78.jpg",
     "source_name": "Reporte Regional",
     "source_type": "google_news",
     "video_id": null,
-    "slug": "malvinas-argentinas-un-peaton-resulto-lesionado-tras-un-accidente-en-la-ruta-19-reporte-regional"
+    "slug": "malvinas-argentinas-un-peaton-resulto-lesionado-tras-un-accidente-en-la-ruta-19-reporte-regional",
+    "image_original": "https://reporteregional.com/wp-content/uploads/2026/12/11814-647fdc7d13303ea9522486a7-d.jpg"
   },
   "siniestro-vial-un-nino-de-tres-anos-fue-atropellado-por-una-camioneta-en-malvinas-argentinas-mira-el": {
     "title": "Siniestro vial. Un niño de tres años fue atropellado por una camioneta en Malvinas Argentinas - Mirá El Norte",
@@ -2978,10 +2979,48 @@
     "description": "Un niño de tres años fue embestido por una camioneta en Malvinas Argentinas Reporte Regional",
     "pub_date": "15/12/2026",
     "pub_date_raw": "2026-12-15T12:31:44",
-    "image": null,
+    "image": "/img/3a596f9399125649.jpg",
     "source_name": "Reporte Regional",
     "source_type": "google_news",
     "video_id": null,
-    "slug": "un-nino-de-tres-anos-fue-embestido-por-una-camioneta-en-malvinas-argentinas-reporte-regional"
+    "slug": "un-nino-de-tres-anos-fue-embestido-por-una-camioneta-en-malvinas-argentinas-reporte-regional",
+    "image_original": "https://reporteregional.com/wp-content/uploads/2026/12/11937-1e930d90603ac8fdc899ab64-d.jpg"
+  },
+  "es-la-obra-mas-importante-de-nuestra-historia-malvinas-argentinas-inauguro-un-paso-clave": {
+    "title": "“Es la obra más importante de nuestra historia”: Malvinas Argentinas inauguró un paso clave",
+    "link": "https://www.youtube.com/watch?v=XlVRxmUcTyQ",
+    "description": "Seguinos también en: WEB: https://www.cba24n.com.ar INSTAGRAM: https://www.instagram.com/canal10cba/",
+    "pub_date": "16/12/2026",
+    "pub_date_raw": "2026-12-16T17:31:55",
+    "image": "https://i1.ytimg.com/vi/XlVRxmUcTyQ/hqdefault.jpg",
+    "source_name": "Canal 10 Córdoba",
+    "source_type": "youtube",
+    "video_id": "XlVRxmUcTyQ",
+    "slug": "es-la-obra-mas-importante-de-nuestra-historia-malvinas-argentinas-inauguro-un-paso-clave"
+  },
+  "es-la-obra-mas-importante-de-nuestra-historia-malvinas-argentinas-inauguro-un-paso-clave-cba24n": {
+    "title": "“Es la obra más importante de nuestra historia”: Malvinas Argentinas inauguró un paso clave - Cba24n",
+    "link": "https://www.cba24n.com.ar/cordoba/-es-la-obra-mas-importante-de-nuestra-historia---malvinas-argentinas-inauguro-un-paso-clave_a6b22c4d79e55ded27613e57e",
+    "description": "“Es la obra más importante de nuestra historia”: Malvinas Argentinas inauguró un paso clave Cba24n",
+    "pub_date": "16/12/2026",
+    "pub_date_raw": "2026-12-16T17:27:00",
+    "image": "/img/7256762e2a68c0d6.jpg",
+    "source_name": "Cba24n",
+    "source_type": "google_news",
+    "video_id": null,
+    "slug": "es-la-obra-mas-importante-de-nuestra-historia-malvinas-argentinas-inauguro-un-paso-clave-cba24n",
+    "image_original": "https://srt-app.tadevel-cdn.com/hostname/www.cba24n.com.ar/api/v1/image/article/6b22c4d79e55ded27613e57e/facebook?v=6dce52e42ac56d7d63893e5a2514289a&s=43e205f033247a334a8babf6f44f1673"
+  },
+  "malvinas-argentinas-habilitaron-una-conexion-clave-sobre-la-ruta-19": {
+    "title": "🚧 Malvinas Argentinas: habilitaron una conexión clave sobre la Ruta 19",
+    "link": "https://www.youtube.com/shorts/gqaAZ635GRA",
+    "description": "Quedó habilitado el distribuidor a distinto nivel sobre la Ruta Nacional 19, una obra que permite conectar ambos lados de la ciudad y mejorar la circulación. La intervención busca fortalecer la seguridad vial y beneficiar a unos 21 mil habitantes de Malvinas Argentinas. El intendente Gastón Mazzalay destacó la importancia de esta conexión para la comunidad. 🔴 Miranos en YouTube 🔻 Canal 10 Córdoba 🔻 📰 Todas las noticias de Córdoba en cba24n.com.ar 🌐 #MalvinasArgentinas #Ruta19 #Obras #Córdoba Seguinos también en: WEB: https://www.cba24n.com.ar INSTAGRAM: https://www.instagram.com/canal10cba/",
+    "pub_date": "16/12/2026",
+    "pub_date_raw": "2026-12-16T18:27:37",
+    "image": "https://i4.ytimg.com/vi/gqaAZ635GRA/hqdefault.jpg",
+    "source_name": "Canal 10 Córdoba",
+    "source_type": "youtube",
+    "video_id": "gqaAZ635GRA",
+    "slug": "malvinas-argentinas-habilitaron-una-conexion-clave-sobre-la-ruta-19"
   }
 }
