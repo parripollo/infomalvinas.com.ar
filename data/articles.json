@@ -2556,11 +2556,12 @@
     "description": "La Provincia habilitó una obra histórica que conecta la ciudad a ambos lados de la Ruta 19 en Malvinas Argentinas · Gobierno de Córdoba",
     "pub_date": "03/12/2026",
     "pub_date_raw": "2026-12-03T17:55:30",
-    "image": null,
+    "image": "/img/3d9af1ba963bca46.jpg",
     "source_name": "· Gobierno de Córdoba",
     "source_type": "google_news",
     "video_id": null,
-    "slug": "la-provincia-habilito-una-obra-historica-que-conecta-la-ciudad-a-ambos-lados-de-la-ruta-19-en-malvin"
+    "slug": "la-provincia-habilito-una-obra-historica-que-conecta-la-ciudad-a-ambos-lados-de-la-ruta-19-en-malvin",
+    "image_original": "https://www.cba.gov.ar/wp-content/uploads/2026/12/MLL-en-Malvinas-Arg-RN-19.jpeg"
   },
   "habilitaron-obra-historica-que-conecta-malvinas-argentinas-a-ambos-lados-de-la-ruta-19-el-periodico": {
     "title": "Habilitaron obra histórica que conecta Malvinas Argentinas a ambos lados de la ruta 19 - El Periódico - San Francisco",
@@ -3087,5 +3088,17 @@
     "video_id": null,
     "slug": "malvinas-argentinas-un-motociclista-resulto-lesionado-tras-caer-en-la-ruta-19-reporte-regional",
     "image_original": "https://reporteregional.com/wp-content/uploads/2026/12/12231-5e2331ace93953fab1e73f43-d.jpg"
+  },
+  "tomodachi-dojo-de-malvinas-argentinas-logro-diez-podios-nacionales-reporte-regional": {
+    "title": "Tomodachi Dojo de Malvinas Argentinas logró diez podios nacionales - Reporte Regional",
+    "link": "https://reporteregional.com/deportes/tomodachi-dojo-malvinas-argentinas-diez-podios-nacionales/",
+    "description": "Tomodachi Dojo de Malvinas Argentinas logró diez podios nacionales Reporte Regional",
+    "pub_date": "21/12/2026",
+    "pub_date_raw": "2026-12-21T04:00:55",
+    "image": null,
+    "source_name": "Reporte Regional",
+    "source_type": "google_news",
+    "video_id": null,
+    "slug": "tomodachi-dojo-de-malvinas-argentinas-logro-diez-podios-nacionales-reporte-regional"
   }
 }
