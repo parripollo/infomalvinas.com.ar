@@ -3095,10 +3095,37 @@
     "description": "Tomodachi Dojo de Malvinas Argentinas logró diez podios nacionales Reporte Regional",
     "pub_date": "21/12/2026",
     "pub_date_raw": "2026-12-21T04:00:55",
-    "image": null,
+    "image": "/img/e0de74ce1f898885.jpg",
     "source_name": "Reporte Regional",
     "source_type": "google_news",
     "video_id": null,
-    "slug": "tomodachi-dojo-de-malvinas-argentinas-logro-diez-podios-nacionales-reporte-regional"
+    "slug": "tomodachi-dojo-de-malvinas-argentinas-logro-diez-podios-nacionales-reporte-regional",
+    "image_original": "https://reporteregional.com/wp-content/uploads/2026/12/12379-5a78b0aa23b5d5591fe08975-d.jpg"
+  },
+  "el-equipo-de-salud-del-cic-de-malvinas-argentinas-organiza-un-encuentro-navideno": {
+    "title": "El equipo de salud del CIC de Malvinas Argentinas organiza un encuentro navideño",
+    "link": "https://reporteregional.com/malvinas/equipo-salud-cic-malvinas-argentinas-encuentro-navideno/",
+    "description": "La jornada será este jueves 24 de diciembre, desde las 17:30, en el Centro Integrador Comunitario de Malvinas Argentinas. La propuesta incluirá juegos, actividades recreativas, sorteos y entrega de regalos para los niños. El equipo de salud del Centro Integrador Comunitario (CIC) de Malvinas Argentinas invitó a las familias de la ciudad a participar de […]",
+    "pub_date": "23/12/2026",
+    "pub_date_raw": "2026-12-23T02:30:36",
+    "image": "/img/9e3cd849d1e423c7.jpg",
+    "source_name": "Reporte Regional",
+    "source_type": "rss",
+    "video_id": null,
+    "slug": "el-equipo-de-salud-del-cic-de-malvinas-argentinas-organiza-un-encuentro-navideno",
+    "image_original": "https://reporteregional.com/wp-content/uploads/2026/12/12671-f9af73a7f15005db3761dc25-d.jpg"
+  },
+  "el-equipo-de-salud-del-cic-de-malvinas-argentinas-organiza-un-encuentro-navideno-reporte-regional": {
+    "title": "El equipo de salud del CIC de Malvinas Argentinas organiza un encuentro navideño - Reporte Regional",
+    "link": "https://reporteregional.com/malvinas/equipo-salud-cic-malvinas-argentinas-encuentro-navideno/",
+    "description": "El equipo de salud del CIC de Malvinas Argentinas organiza un encuentro navideño Reporte Regional",
+    "pub_date": "23/12/2026",
+    "pub_date_raw": "2026-12-23T02:30:36",
+    "image": "/img/9e3cd849d1e423c7.jpg",
+    "source_name": "Reporte Regional",
+    "source_type": "google_news",
+    "video_id": null,
+    "slug": "el-equipo-de-salud-del-cic-de-malvinas-argentinas-organiza-un-encuentro-navideno-reporte-regional",
+    "image_original": "https://reporteregional.com/wp-content/uploads/2026/12/12671-f9af73a7f15005db3761dc25-d.jpg"
   }
 }
